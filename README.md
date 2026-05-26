@@ -1,11 +1,11 @@
 # Gali Studio
 
-Landing page profesional para portfolio y comunidad creativa.
+Noir-style landing page for a creative community and digital design enthusiast.
 
 ## Incluye
 - Diseño responsive
-- Estética editorial / alternativa
-- Secciones para portfolio, vlogs y recursos
+- Editorial / Noir aesthetic (B&W)
+- Sections for design resources, vlogs, and community
 - Integración con Instagram y YouTube
 - HTML + CSS + JS
 
@@ -15,7 +15,7 @@ Landing page profesional para portfolio y comunidad creativa.
 3. Publicar
 
 ## Ideal para
-- Diseñadores digitales
-- Creative direction
-- Portfolio visual
-- Community hub
+- Digital design hobbyists
+- Content creators
+- Creative communities
+- Visual archives
