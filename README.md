@@ -2,7 +2,7 @@
 
 Una plataforma web moderna, minimalista y completamente responsiva desarrollada para un **Estudio de Diseño**. El sitio está optimizado para exhibir identidades de marca, proyectos creativos, portfolios visuales y servicios profesionales con una navegación fluida e intuitiva.
 
-![Presentación](images/gali-user.png)
+![Presentación](images/presentacion.png)
 
 ---
 
